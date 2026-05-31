@@ -1,0 +1,6 @@
+@upload_image_asp_HostAddress = http://localhost:5017
+
+GET {{upload_image_asp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
